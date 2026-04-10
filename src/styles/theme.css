@@ -1,0 +1,85 @@
+:root {
+  --bg: #f2f3f3;
+  --bg-elev-1: #ffffff;
+  --bg-elev-2: #fafafa;
+  --bg-elev-3: #eaeded;
+  --line: #cbd5df;
+  --line-soft: #e7ebef;
+  --text: #16191f;
+  --text-soft: #414d5c;
+  --text-dim: #5f6b7a;
+  --aws-orange: #ff9900;
+  --aws-cyan: #0972d3;
+  --aws-green: #037f0c;
+  --danger: #d91515;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-soft: 0 1px 2px rgba(22, 25, 31, 0.08), 0 4px 12px rgba(22, 25, 31, 0.06);
+  --font-main: 'Segoe UI', Tahoma, Arial, sans-serif;
+  --font-heading: 'Segoe UI', Tahoma, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  margin: 0;
+}
+
+a {
+  color: var(--aws-cyan);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--aws-cyan);
+  outline-offset: 2px;
+}
+
+.app.compact {
+  --radius-md: 10px;
+  --radius-lg: 12px;
+}
+
+.app.dark {
+  --bg: #0f141a;
+  --bg-elev-1: #161b22;
+  --bg-elev-2: #1d232c;
+  --bg-elev-3: #252c36;
+  --line: #34404d;
+  --line-soft: #232b36;
+  --text: #f2f3f3;
+  --text-soft: #c5ced6;
+  --text-dim: #98a4b3;
+  --shadow-soft: 0 14px 30px rgba(0, 0, 0, 0.28);
+}
